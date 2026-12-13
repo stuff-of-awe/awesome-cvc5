@@ -3,6 +3,8 @@
 
 Move between an SMT-LIB problem and an API example while keeping the logic and expected result visible.
 
+## Resources
+
 - [Project and community](https://cvc5.github.io/) — Find release information, research and the project discussion channel.
 - [Manual](https://cvc5.github.io/docs/latest/) — Choose the manual corresponding to the installed release before using solver options.
 - [Worked examples](https://cvc5.github.io/docs/latest/examples/examples.html) — Compare the examples in the available APIs and SMT-LIB.
